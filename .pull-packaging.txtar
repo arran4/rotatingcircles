@@ -1,0 +1,14 @@
+-- config.json --
+{
+  "license": "MIT",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "media-gfx"
+    }
+  }
+}
+-- adoption-blockers.txt --
+GoReleaser-based discovery; verify case-sensitive platform aliases and executable paths, graphical runtime and native install. Wire draft release and tap handover.
