@@ -1,0 +1,15 @@
+-- config.json --
+{
+  "license": "MIT",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "media-gfx"
+    },
+    "scoop": {},
+    "winget": {},
+    "chocolatey": {}
+  }
+}
